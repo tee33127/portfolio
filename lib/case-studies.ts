@@ -27,6 +27,40 @@ export type CaseStudy = {
 
 export const caseStudies: CaseStudy[] = [
   {
+    slug: "r-guard",
+    title: "R-Guard",
+    subtitle: "AI guardrail dashboard",
+    outcome: "Turned a dashboard of technical logs into an overview a product owner can read",
+    type: "UX/UI Design · Web Dashboard",
+    year: "2026",
+    role: "UX/UI Trainee, SCG Digital",
+    team: "2 designers, with a product owner and developers",
+    description:
+      "Redesigned the dashboard of an AI guardrail platform, so product owners can see how well their AI agent is protected.",
+    problem:
+      "The dashboard was built around technical logs, so product owners couldn't tell whether their AI agent was safe or explain why a message was blocked.",
+    myContribution:
+      "I designed all of the UI, from user flow and wireframes to final screens, wrote the developer specs, and helped with the design system.",
+    result:
+      "A full flow from login to a single blocked message, revised after a product owner review and handed off with states, notes and a chart spec.",
+    thumbnail: "/images/r-guard/thumbnail.webp",
+    th: {
+      subtitle: "Dashboard สำหรับระบบ AI guardrail",
+      outcome: "เปลี่ยน dashboard ที่เต็มไปด้วย log ทางเทคนิค ให้เป็นภาพรวมที่ product owner อ่านเข้าใจ",
+      type: "UX/UI Design · Web Dashboard",
+      role: "UX/UI Trainee ที่ SCG Digital",
+      team: "Designer 2 คน ทำงานร่วมกับ product owner และ developer",
+      description:
+        "ออกแบบ dashboard ของระบบ AI guardrail ใหม่ เพื่อให้ product owner เห็นว่า AI agent ของตัวเองได้รับการป้องกันดีแค่ไหน",
+      problem:
+        "Dashboard เดิมสร้างจาก log ทางเทคนิค product owner จึงบอกไม่ได้ว่า AI agent ของตัวเองปลอดภัยไหม และอธิบายไม่ได้ว่าทำไมข้อความถึงถูกบล็อก",
+      myContribution:
+        "ผมออกแบบ UI ทั้งหมด ตั้งแต่ user flow, wireframe จนถึงหน้าจอจริง เขียน spec ให้ developer และช่วยทำ design system",
+      result:
+        "ได้ flow ครบตั้งแต่ login จนถึงการเปิดดูข้อความที่ถูกบล็อก ปรับตาม feedback จาก product owner และส่งต่อพร้อม state ต่าง ๆ, note และ chart spec",
+    },
+  },
+  {
     slug: "kidsconnect",
     title: "KidsConnect",
     subtitle: "Family task management app",
