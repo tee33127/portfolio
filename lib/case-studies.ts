@@ -61,6 +61,38 @@ export const caseStudies: CaseStudy[] = [
     },
   },
   {
+    slug: "weshape",
+    title: "WeShape Studio",
+    subtitle: "From fixing a website to asking who it was for",
+    outcome: "Found no evidence yet for the main user group I proposed, and suggested three groups to talk to next",
+    type: "UX Research · Discovery",
+    year: "2026",
+    role: "UX/UI Trainee, SCG Digital",
+    team: "Worked with a senior teammate, the product owner and the design team",
+    description:
+      "Research and landing page structure for an AI tool that places home materials into a photo of a real room.",
+    problem:
+      "WeShape had three possible users, all based on assumptions, and its website tried to speak to all of them at once.",
+    myContribution:
+      "I did the desk research, helped a senior teammate structure the landing page, interviewed two contractors and turned the findings into a recommendation for the team.",
+    result:
+      "Neither interview showed evidence that WeShape helps contractors close a sale, so I suggested three groups to talk to before investing in more design.",
+    thumbnail: "/images/weshape/thumbnail-laptops.webp",
+    th: {
+      subtitle: "จากแก้หน้าเว็บ สู่คำถามว่าเราทำเพื่อใคร",
+      outcome: "พบว่ากลุ่มผู้ใช้หลักที่ผมเสนอเองยังไม่มีหลักฐานรองรับ และเสนอ 3 กลุ่มที่ควรคุยต่อ",
+      type: "UX Research · Discovery",
+      role: "UX/UI Trainee ที่ SCG Digital",
+      team: "ทำงานร่วมกับรุ่นพี่ product owner และทีม designer",
+      description: "งานวิจัยและวางโครง landing page ของเครื่องมือ AI ที่วางวัสดุตกแต่งบ้านลงในรูปห้องจริง",
+      problem: "WeShape มีกลุ่มผู้ใช้ที่เป็นไปได้ 3 กลุ่ม ซึ่งมาจากการคาดเดาทั้งหมด และหน้าเว็บพยายามคุยกับทุกกลุ่มพร้อมกัน",
+      myContribution:
+        "ผมทำ desk research ช่วยรุ่นพี่วางโครง landing page สัมภาษณ์ผู้รับเหมา 2 คน และสรุปผลเป็นข้อเสนอให้ทีม",
+      result:
+        "การสัมภาษณ์ทั้ง 2 ครั้งไม่พบหลักฐานว่า WeShape ช่วยให้ผู้รับเหมาปิดการขายได้ ผมจึงเสนอ 3 กลุ่มที่ควรไปคุยก่อนลงทุนออกแบบต่อ",
+    },
+  },
+  {
     slug: "kidsconnect",
     title: "KidsConnect",
     subtitle: "Family task management app",
