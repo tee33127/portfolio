@@ -43,7 +43,7 @@ export const caseStudies: CaseStudy[] = [
       "I designed all of the UI, from user flow and wireframes to final screens, wrote the developer specs, and helped with the design system.",
     result:
       "A full flow from login to a single blocked message, revised after a product owner review and handed off with states, notes and a chart spec.",
-    thumbnail: "/images/r-guard/thumbnail.webp",
+    thumbnail: "/images/r-guard/thumbnail-laptops.webp",
     th: {
       subtitle: "Dashboard สำหรับระบบ AI guardrail",
       outcome: "เปลี่ยน dashboard ที่เต็มไปด้วย log ทางเทคนิค ให้เป็นภาพรวมที่ product owner อ่านเข้าใจ",
