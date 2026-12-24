@@ -77,7 +77,7 @@ export const caseStudies: CaseStudy[] = [
       "I did the desk research, helped a senior teammate structure the landing page, interviewed two contractors and turned the findings into a recommendation for the team.",
     result:
       "Neither interview showed evidence that WeShape helps contractors close a sale, so I suggested three groups to talk to before investing in more design.",
-    thumbnail: "/images/weshape/thumbnail-laptops.webp",
+    thumbnail: "/images/weshape/thumbnail-studio.webp",
     th: {
       subtitle: "จากแก้หน้าเว็บ สู่คำถามว่าเราทำเพื่อใคร",
       outcome: "พบว่ากลุ่มผู้ใช้หลักที่ผมเสนอเองยังไม่มีหลักฐานรองรับ และเสนอ 3 กลุ่มที่ควรคุยต่อ",

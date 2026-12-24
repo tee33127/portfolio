@@ -1,6 +1,6 @@
 WeShape Studio is an AI tool that places home materials into a photo of a real room. As a trainee at SCG Digital, I started out wanting to fix a website that didn't make clear who it was for. That question took me further than the website. I did desk research, helped a senior teammate structure the landing page, then interviewed two contractors. I found no evidence yet for the user group I had proposed myself.
 
-![Two overlapping laptops. The back one shows the WeShape Studio landing page. The front one shows the board used to structure the page, starting with the questions What and Why](/images/weshape/hero-laptops.webp "The landing page was designed by a senior teammate. The board in front is the structure I helped with.")
+![Two floating laptops. The left one shows the WeShape Studio landing page. The right one shows a room being designed in the tool, with navy tiles chosen for the wall](/images/weshape/hero-studio.webp "Left: the landing page, designed by a senior teammate. Right: trying a wall material in WeShape Studio. Both screens are in Thai.")
 
 ## Empathize
 
