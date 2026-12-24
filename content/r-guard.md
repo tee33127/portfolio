@@ -1,6 +1,6 @@
 R-Guard checks the messages people send to a company's AI agents and blocks the risky ones. During my traineeship at SCG Digital, I redesigned its dashboard. I designed all of the UI and helped with the design system, which was the other designer's main job. The goal was simple to say and harder to design: a product owner should be able to see how well their agent is protected without reading technical logs.
 
-![Two laptops. The larger one behind shows the R-Guard overview page with total, allowed and blocked requests. The smaller one in front shows the R-Guard logo over a view of Earth from above the clouds](/images/r-guard/hero-laptops.webp "The final overview page. All figures are sample data.")
+![Two laptops. The larger one behind shows the R-Guard overview page with the total number of requests. The smaller one in front shows the R-Guard logo over a view of Earth from above the clouds](/images/r-guard/hero-laptops.webp "The final overview page. All figures are sample data.")
 
 ## Empathize
 
