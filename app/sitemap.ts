@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     { path: "/", hasThai: true },
     { path: "/about", hasThai: true },
+    { path: "/work", hasThai: true },
     { path: "/visual-work", hasThai: true },
     ...caseStudies.map((study) => ({
       path: `/work/${study.slug}`,

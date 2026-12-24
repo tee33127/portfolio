@@ -38,6 +38,7 @@ function languageAlternates(path: string) {
 const bilingualPages = {
   home: { path: "/", title: "homeTitle", description: "homeDescription", share: "shareDescription" },
   about: { path: "/about", title: "aboutTitle", description: "aboutDescription", share: "aboutDescription" },
+  work: { path: "/work", title: "workTitle", description: "workDescription", share: "workDescription" },
   visual: { path: "/visual-work", title: "visualTitle", description: "visualDescription", share: "visualDescription" },
 } as const;
 

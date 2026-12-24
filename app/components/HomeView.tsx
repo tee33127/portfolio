@@ -1,15 +1,17 @@
 import Link from "next/link";
 import Image from "next/image";
-import { caseStudies, localizedStudy } from "@/lib/case-studies";
-import { caseStudyLink } from "@/lib/case-study-content";
+import { caseStudies } from "@/lib/case-studies";
 import { visualWork, localizedWork } from "@/lib/visual-work";
 import { localePath, type Dictionary } from "@/lib/i18n";
+import CaseStudyCard from "./CaseStudyCard";
 import ScrollToContact from "./ScrollToContact";
 
+// The homepage shows the first projects in lib/case-studies.ts.
+// All of them are on the UX Work page.
+const featuredCaseStudyCount = 2;
 const featuredVisualWorkSlugs = ["moonlight-blade-perspective", "rov-skin-promo"];
 
-// Homepage for both languages. On the Thai page, a case study card links to
-// the Thai case study once it exists, and to the English one until then.
+// Homepage for both languages.
 export default function HomeView({ t }: { t: Dictionary }) {
   return (
     <>
@@ -54,41 +56,16 @@ export default function HomeView({ t }: { t: Dictionary }) {
           <p className="text-sm text-zinc-600 dark:text-zinc-400 mb-8">{t.home.caseStudiesNote}</p>
         )}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-10">
-          {caseStudies.map((study) => {
-            const card = localizedStudy(study, t.lang);
-            const link = caseStudyLink(t.lang, study.slug);
-            return (
-              <Link
-                key={study.slug}
-                href={link.href}
-                hrefLang={link.fallbackToEnglish ? "en" : undefined}
-                className="group block"
-              >
-                <div className="overflow-hidden rounded-xl mb-5">
-                  <Image
-                    src={study.thumbnail}
-                    alt=""
-                    width={800}
-                    height={500}
-                    className="w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-[1.02]"
-                  />
-                </div>
-                <div className="flex items-start justify-between gap-2">
-                  <div>
-                    <p lang="en" className="text-lg font-medium text-black dark:text-white leading-snug">
-                      {study.title}
-                    </p>
-                    <p className="text-base text-zinc-600 dark:text-zinc-400 mt-1">{card.subtitle}</p>
-                    <p className="text-sm text-zinc-600 dark:text-zinc-400 mt-1">{card.outcome}</p>
-                  </div>
-                  <span className="text-sm text-zinc-600 dark:text-zinc-400 shrink-0 mt-1">
-                    {study.year}
-                  </span>
-                </div>
-              </Link>
-            );
-          })}
+          {caseStudies.slice(0, featuredCaseStudyCount).map((study) => (
+            <CaseStudyCard key={study.slug} t={t} study={study} />
+          ))}
         </div>
+        <Link
+          href={localePath(t.lang, "/work")}
+          className="inline-block mt-10 text-sm font-medium text-black dark:text-white hover:opacity-60 transition-opacity"
+        >
+          {t.home.caseStudiesLink} <span aria-hidden="true">→</span>
+        </Link>
       </section>
 
       <section className="mt-20">

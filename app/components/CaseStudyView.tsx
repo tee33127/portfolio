@@ -26,7 +26,7 @@ export default function CaseStudyView({
   return (
     <article className="pb-16">
       <Link
-        href={localePath(t.lang, "/")}
+        href={localePath(t.lang, "/work")}
         className="inline-block text-sm text-zinc-600 dark:text-zinc-400 hover:text-black dark:hover:text-white transition-colors mb-12"
       >
         <span aria-hidden="true">←</span> {l.back}

@@ -7,7 +7,7 @@ const linkClass =
 export default function NavLinks({ t }: { t: Dictionary }) {
   return (
     <>
-      <Link href={localePath(t.lang, "/")} className={linkClass}>
+      <Link href={localePath(t.lang, "/work")} className={linkClass}>
         {t.nav.work}
       </Link>
       <Link href={localePath(t.lang, "/visual-work")} aria-label={t.nav.visual} className={linkClass}>

@@ -18,6 +18,8 @@ const en = {
     shareDescription: "UX Designer and Researcher based in Bangkok, Thailand.",
     aboutTitle: "About: Tee",
     aboutDescription: "UX Designer and Researcher based in Bangkok, Thailand.",
+    workTitle: "UX Work: Tee",
+    workDescription: "UX design and research case studies by Tee, a UX designer and researcher based in Bangkok, Thailand.",
     visualTitle: "Visual & Motion Work: Tee",
     visualDescription:
       "Video editing and motion graphics work from Tee's time as a Video Editor at Garena Online.",
@@ -61,6 +63,7 @@ const en = {
     moreAbout: "More about me",
     caseStudiesHeading: "UX Case Studies",
     caseStudiesNote: null as string | null,
+    caseStudiesLink: "View all UX work",
     visualHeading: "Visual & Motion Work",
     visualLink: "View visual & motion work",
   },
@@ -113,6 +116,9 @@ const en = {
     ],
     resume: "View resume",
   },
+  work: {
+    heading: "UX Work",
+  },
   visual: {
     heading: "Visual & Motion Work",
     intro:
@@ -139,7 +145,7 @@ const en = {
     result: "Result",
     report: "View full research report",
     next: "Next",
-    back: "Work",
+    back: "UX Work",
     sectionsLabel: "Case study sections",
     ogLabel: "UX CASE STUDY",
     ogByline: "Teetawat T. · UX Designer & Researcher",
@@ -163,6 +169,8 @@ const th: Dictionary = {
     shareDescription: "UX designer และ researcher ในกรุงเทพฯ",
     aboutTitle: "เกี่ยวกับผม: ธีธวัช",
     aboutDescription: "UX designer และ researcher ในกรุงเทพฯ",
+    workTitle: "ผลงาน UX: ธีธวัช",
+    workDescription: "กรณีศึกษาด้าน UX design และ UX research ของธีธวัช UX designer และ researcher ในกรุงเทพฯ",
     visualTitle: "งานภาพและโมชัน: ธีธวัช",
     visualDescription: "ผลงานตัดต่อวิดีโอและ motion graphics ช่วงที่ผมเป็น Video Editor ที่ Garena Online",
     titleSuffix: "ธีธวัช",
@@ -205,6 +213,7 @@ const th: Dictionary = {
     moreAbout: "รู้จักผมเพิ่มเติม",
     caseStudiesHeading: "กรณีศึกษา UX",
     caseStudiesNote: null,
+    caseStudiesLink: "ดูผลงาน UX ทั้งหมด",
     visualHeading: "งานภาพและโมชัน",
     visualLink: "ดูงานภาพและโมชันทั้งหมด",
   },
@@ -249,6 +258,9 @@ const th: Dictionary = {
       },
     ],
     resume: "ดูเรซูเม่",
+  },
+  work: {
+    heading: "ผลงาน UX",
   },
   visual: {
     heading: "งานภาพและโมชัน",
@@ -306,7 +318,7 @@ export function localePath(lang: Lang, path: string): string {
 export function alternatePath(pathname: string, target: Lang, thaiCaseStudies: string[]): string {
   const enPath = pathname === "/th" ? "/" : pathname.startsWith("/th/") ? pathname.slice(3) : pathname;
   if (target === "en") return enPath;
-  if (["/", "/about", "/visual-work"].includes(enPath)) return localePath("th", enPath);
+  if (["/", "/about", "/work", "/visual-work"].includes(enPath)) return localePath("th", enPath);
   const work = enPath.match(/^\/work\/([^/]+)$/);
   if (work && thaiCaseStudies.includes(work[1])) return localePath("th", enPath);
   return "/th";

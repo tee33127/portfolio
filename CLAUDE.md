@@ -18,6 +18,7 @@
 ## Where things are
 - Case study text: `content/<slug>.md`, Thai in `content/th/<slug>.md` (a Thai case study page exists only when that file exists)
 - Case study card metadata: `lib/case-studies.ts` (Thai text in each project's `th` block)
+- The homepage shows the first 2 projects in `lib/case-studies.ts`; the UX Work page (`/work`) shows all of them. Card: `app/components/CaseStudyCard.tsx`
 - Visual & Motion work: `lib/visual-work.ts` (Thai titles and roles in `th`)
 - Images: `public/images/<slug>/` (webp)
 - Visual work videos: `public/media/visual-work/`
@@ -39,7 +40,7 @@
 - Accessibility is my specialty. Every change must meet WCAG 2.2 AA: contrast, alt text, keyboard access, visible focus.
 
 ## Languages
-- The whole site is bilingual: English, plus Thai at `/th` for every page (homepage, About, Visual & Motion, all case studies).
+- The whole site is bilingual: English, plus Thai at `/th` for every page (homepage, UX Work, About, Visual & Motion, all case studies).
 - Thai case studies live in `content/th/<slug>.md`. Any change to an English case study must be made in the Thai file too (then run the number check).
 - A new case study without a Thai file yet: its Thai card falls back to the English page, and the EN/TH toggle goes to /th.
 - Once Thai exists, every UI text change must update both languages.
